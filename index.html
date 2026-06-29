@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber Arena 2P | Dual Shooting Arcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game-container">
+    <!-- Top HUD / Scoreboard -->
+    <header id="hud">
+      <div class="player-hud p1-hud">
+        <div class="player-name">PLAYER 1 <span class="controls-hint">(WASD + SPACE)</span></div>
+        <div class="health-bar-container">
+          <div id="p1-health" class="health-bar"></div>
+        </div>
+        <div class="hud-stats">
+          <span id="p1-score" class="score">SCORE: 0</span>
+          <span id="p1-powerup" class="powerup-status">WEAPON: NORMAL</span>
+        </div>
+      </div>
+
+      <div class="vs-badge">VS</div>
+
+      <div class="player-hud p2-hud">
+        <div class="player-name">PLAYER 2 <span class="controls-hint">(ARROWS + ENTER)</span></div>
+        <div class="health-bar-container">
+          <div id="p2-health" class="health-bar"></div>
+        </div>
+        <div class="hud-stats">
+          <span id="p2-score" class="score">SCORE: 0</span>
+          <span id="p2-powerup" class="powerup-status">WEAPON: NORMAL</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Game Canvas -->
+    <canvas id="gameCanvas" width="1000" height="600"></canvas>
+
+    <!-- Overlay Screen (Start / Game Over) -->
+    <div id="overlay" class="overlay">
+      <div class="overlay-card">
+        <h1 id="overlay-title" class="glitch-title">CYBER ARENA 2P</h1>
+        <p id="overlay-subtitle">Local Dual Player Shooting Combat</p>
+
+        <div class="controls-guide">
+          <div class="guide-box p1-guide">
+            <h3>🟢 Player 1</h3>
+            <p><strong>Move:</strong> W, A, S, D</p>
+            <p><strong>Shoot:</strong> Spacebar</p>
+          </div>
+          <div class="guide-box p2-guide">
+            <h3>🔵 Player 2</h3>
+            <p><strong>Move:</strong> Arrow Keys</p>
+            <p><strong>Shoot:</strong> Enter Key</p>
+          </div>
+        </div>
+
+        <button id="start-btn" class="cyber-btn">START COMBAT</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
